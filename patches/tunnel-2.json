@@ -1,0 +1,804 @@
+{
+  "name": "Tunnel 2",
+  "author": "brucelane",
+  "description": "BRVME's Tunnel: pads into a bass3 synth (D minor) and bd, hh and dr55 drums, 9 steps.",
+  "nodes": [
+    {
+      "id": "h5OpINEVVhTNVg_Ube-TW",
+      "type": "pad-node",
+      "position": {
+        "x": 73.50154334228806,
+        "y": -510.96672321764555
+      },
+      "data": {
+        "title": "Pad",
+        "icon": "Spline",
+        "state": "running",
+        "grid": [
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ],
+        "mode": "chord",
+        "octave": 2,
+        "buttonModifiers": {},
+        "selectedKey": "D",
+        "selectedScaleType": "minor",
+        "steps": 9
+      }
+    },
+    {
+      "id": "pPAlw2aMjxXaH_OscCJGa",
+      "type": "synth-select-node",
+      "position": {
+        "x": -69.59156163602401,
+        "y": 596.6981508205295
+      },
+      "data": {
+        "title": "Synths",
+        "sound": "bass3",
+        "icon": "CheckCheck",
+        "state": "running"
+      }
+    },
+    {
+      "id": "MXO7q3p6wZWSV8QJ34231",
+      "type": "pad-node",
+      "position": {
+        "x": 617.5113370093298,
+        "y": -458.9221973114962
+      },
+      "data": {
+        "title": "Pad",
+        "icon": "Spline",
+        "state": "running",
+        "selectedKey": "D",
+        "selectedScaleType": "minor",
+        "steps": 9,
+        "grid": [
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "7rPNRZEoR4mL5AD7eBFjY",
+      "type": "drum-sounds-node",
+      "position": {
+        "x": 469.2596375723288,
+        "y": 411.88847773745584
+      },
+      "data": {
+        "title": "Drums",
+        "sound": "bd",
+        "icon": "Music",
+        "state": "running"
+      }
+    },
+    {
+      "id": "d_g6VB3lS8yNeXyLZ0hSz",
+      "type": "pad-node",
+      "position": {
+        "x": 1112.2005140273834,
+        "y": -450.2011623206875
+      },
+      "data": {
+        "title": "Pad",
+        "icon": "Spline",
+        "state": "running",
+        "steps": 9,
+        "grid": [
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "IwWWWxm54JKHtw0bHAbiJ",
+      "type": "drum-sounds-node",
+      "position": {
+        "x": 1068.6729858625772,
+        "y": 277.5791085948722
+      },
+      "data": {
+        "title": "Drums",
+        "sound": "hh",
+        "icon": "Music",
+        "state": "running"
+      }
+    },
+    {
+      "id": "3lhfShypItj6Ix3rMqK5V",
+      "type": "pad-node",
+      "position": {
+        "x": 1618.8609418657275,
+        "y": -458.90666795364876
+      },
+      "data": {
+        "title": "Pad",
+        "icon": "Spline",
+        "state": "running",
+        "steps": 9,
+        "grid": [
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "WMjKqj5fQSvBzGXUakMIc",
+      "type": "drum-sounds-node",
+      "position": {
+        "x": 1528.3236832829307,
+        "y": 282.802411974649
+      },
+      "data": {
+        "title": "Drums",
+        "sound": "dr55",
+        "icon": "Music",
+        "state": "running"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "MXO7q3p6wZWSV8QJ34231-7rPNRZEoR4mL5AD7eBFjY",
+      "source": "MXO7q3p6wZWSV8QJ34231",
+      "target": "7rPNRZEoR4mL5AD7eBFjY",
+      "type": "default"
+    },
+    {
+      "id": "d_g6VB3lS8yNeXyLZ0hSz-IwWWWxm54JKHtw0bHAbiJ",
+      "source": "d_g6VB3lS8yNeXyLZ0hSz",
+      "target": "IwWWWxm54JKHtw0bHAbiJ",
+      "type": "default"
+    },
+    {
+      "id": "3lhfShypItj6Ix3rMqK5V-WMjKqj5fQSvBzGXUakMIc",
+      "source": "3lhfShypItj6Ix3rMqK5V",
+      "target": "WMjKqj5fQSvBzGXUakMIc",
+      "type": "default"
+    },
+    {
+      "id": "h5OpINEVVhTNVg_Ube-TW-pPAlw2aMjxXaH_OscCJGa",
+      "source": "h5OpINEVVhTNVg_Ube-TW",
+      "target": "pPAlw2aMjxXaH_OscCJGa",
+      "type": "default"
+    }
+  ],
+  "theme": "doom-64",
+  "colorMode": "dark",
+  "cpm": "120",
+  "bpc": "4"
+}
