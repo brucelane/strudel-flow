@@ -9,6 +9,7 @@ import { useAppStore } from '@/store/app-store';
 import { PlayPauseButton } from './play-pause-button';
 import { ZoomSlider } from './zoom-slider';
 import { PresetPopover } from './preset-popover';
+import { SendToJamPanel } from './pattern-panel';
 
 export function EditorToolbar({
   onAddNode,
@@ -112,6 +113,7 @@ export function EditorToolbar({
         </Panel>
       )}
       <ZoomSlider position="bottom-left" />
+      <SendToJamPanel />
       <Panel
         position="top-right"
         className="m-4! flex gap-1 rounded-md border border-border/60 bg-card p-1 sm:m-6!"
