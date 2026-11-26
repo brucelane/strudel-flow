@@ -59,7 +59,7 @@ export const useAppStore = create<AppStore>()(
     edges: initialEdges,
     theme: 'caffeine',
     colorMode: 'system',
-    cpm: '120',
+    cpm: '100',
     bpc: '4',
     pattern: '',
     isPlaying: false,
