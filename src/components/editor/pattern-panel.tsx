@@ -11,7 +11,7 @@ import {
 } from '@/components/ui/popover';
 import { useAppStore } from '@/store/app-store';
 
-// videodromm (2026-11-26): embedded in Reymenta's online Jam (live.videodromm.com), "Send to jam" hands the code to
+// videodromm (2026-11-26): embedded in Reymenta's online Jam (live.brucelane.fr), "Send to jam" hands the code to
 // the page around it, which checks this app's origin and offers it as the player's Strudel part.
 const embedded = typeof window !== 'undefined' && window.parent !== window;
 
